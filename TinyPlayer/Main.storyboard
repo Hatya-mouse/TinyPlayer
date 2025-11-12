@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.Storyboard.XIB" version="3.0" toolsVersion="19455" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES">
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="19455"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Application-->
+        <scene sceneID="M5U-BG-VHC">
+            <objects>
+                <application id="f7V-x8-wJy" sceneMemberID="viewController">
+                    <menu key="mainMenu" title="Main Menu" systemMenu="main" id="DQp-w3-c87">
+                        <items>
+                            <menuItem title="ZuruPlayer" id="3cB-pP-CRi">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="ZuruPlayer" systemMenu="apple" id="Gq5-gz-poo">
+                                    <items>
+                                        <menuItem title="About ZuruPlayer" id="kOO-pp-usn">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="LBk-LT-A8i"/>
+                                        <menuItem title="Preferences…" keyEquivalent="," id="UCO-ua-0Wx"/>
+                                        <menuItem isSeparatorItem="YES" id="Hzr-lP-1QP"/>
+                                        <menuItem title="Services" id="Yls-oh-QkR">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Services" systemMenu="services" id="dUu-gr-hmm"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="zWB-65-viZ"/>
+                                        <menuItem title="Hide ZuruPlayer" keyEquivalent="h" id="bsl-QZ-wHK"/>
+                                        <menuItem title="Hide Others" keyEquivalent="h" id="AYb-M8-iRy">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Show All" id="NZf-8Q-DER">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="Tkl-VC-iJB"/>
+                                        <menuItem title="Quit ZuruPlayer" keyEquivalent="q" id="fCT-Gw-rIA"/>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="File" id="2I6-73-vMX">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="File" id="6XB-CZ-RVr">
+                                    <items>
+                                        <menuItem title="New" keyEquivalent="n" id="qc0-qW-Vqq"/>
+                                        <menuItem title="Open…" keyEquivalent="o" id="fBk-ak-9YA"/>
+                                        <menuItem title="Open Recent" id="O29-Vl-dpk">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Open Recent" systemMenu="recentDocuments" id="9WC-l8-deq">
+                                                <items>
+                                                    <menuItem title="Clear Menu" id="Vax-5t-1oX">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="eTI-7R-e46"/>
+                                        <menuItem title="Close" keyEquivalent="w" id="xL2-gT-kMx"/>
+                                        <menuItem title="Save…" keyEquivalent="s" id="5WQ-on-GsW"/>
+                                        <menuItem title="Save As…" keyEquivalent="S" id="KuB-sd-VAJ"/>
+                                        <menuItem title="Revert to Saved" keyEquivalent="r" id="V39-vO-auG"/>
+                                        <menuItem isSeparatorItem="YES" id="Zro-yE-xBB"/>
+                                        <menuItem title="Page Setup…" keyEquivalent="P" id="r6o-qq-QfK">
+                                            <modifierMask key="keyEquivalentModifierMask" shift="YES" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Print…" keyEquivalent="p" id="fNr-vC-M8z"/>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Edit" id="AQO-9F-flH">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Edit" id="uIA-mg-FTu">
+                                    <items>
+                                        <menuItem title="Undo" keyEquivalent="z" id="e3v-8f-10U"/>
+                                        <menuItem title="Redo" keyEquivalent="Z" id="TB0-KM-N3Q"/>
+                                        <menuItem isSeparatorItem="YES" id="RKY-Bi-kcu"/>
+                                        <menuItem title="Cut" keyEquivalent="x" id="YzY-Un-vJr"/>
+                                        <menuItem title="Copy" keyEquivalent="c" id="5MA-vR-lHE"/>
+                                        <menuItem title="Paste" keyEquivalent="v" id="MYg-EW-oRN"/>
+                                        <menuItem title="Paste and Match Style" keyEquivalent="V" id="BCU-i3-J6n">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Delete" id="38u-8g-eRa">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                        <menuItem title="Select All" keyEquivalent="a" id="0f6-01-86d"/>
+                                        <menuItem isSeparatorItem="YES" id="yvl-O3-FQd"/>
+                                        <menuItem title="Find" id="okG-4y-gKe">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Find" id="LP2-K5-adK">
+                                                <items>
+                                                    <menuItem title="Find…" tag="1" keyEquivalent="f" id="RMv-MP-gis"/>
+                                                    <menuItem title="Find and Replace…" tag="12" keyEquivalent="f" id="wAM-VY-FaS">
+                                                        <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Find Next" tag="2" keyEquivalent="g" id="7u0-2V-qgp"/>
+                                                    <menuItem title="Find Previous" tag="3" keyEquivalent="G" id="sRG-VS-ntE"/>
+                                                    <menuItem title="Use Selection for Find" tag="7" keyEquivalent="e" id="Jlm-be-PB6"/>
+                                                    <menuItem title="Jump to Selection" keyEquivalent="j" id="p3c-Eq-FqU"/>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Spelling and Grammar" id="3lu-eJ-gbP">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Spelling" id="3Re-Zu-Xh6">
+                                                <items>
+                                                    <menuItem title="Show Spelling and Grammar" keyEquivalent=":" id="wFf-TH-31Q"/>
+                                                    <menuItem title="Check Document Now" keyEquivalent=";" id="Kmx-u7-wAO"/>
+                                                    <menuItem isSeparatorItem="YES" id="XUx-rX-i3z"/>
+                                                    <menuItem title="Check Spelling While Typing" id="XJ9-W8-E7q">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Check Grammar With Spelling" id="8tL-uH-9sl">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Correct Spelling Automatically" id="rKL-vZ-zmu">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Substitutions" id="den-xw-gpd">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Substitutions" id="3KM-ht-WPw">
+                                                <items>
+                                                    <menuItem title="Show Substitutions" id="kP1-op-Cz8">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="qUL-69-dTJ"/>
+                                                    <menuItem title="Smart Copy/Paste" id="9jz-Wd-KzD">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Smart Quotes" id="evW-mT-Evx">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Smart Dashes" id="rYe-h1-gIN">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Smart Links" id="BbZ-hi-vMv">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Data Detectors" id="qHM-6R-m9J">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Text Replacement" id="34f-FA-dbA">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Transformations" id="Ws2-fr-On7">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Transformations" id="BlN-B9-mo6">
+                                                <items>
+                                                    <menuItem title="Make Upper Case" id="vnm-47-M1a">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Make Lower Case" id="XV6-9l-Iom">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Capitalize" id="0fn-yg-Ipv">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Speech" id="yxi-Hf-yMF">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Speech" id="cAl-Us-rRW">
+                                                <items>
+                                                    <menuItem title="Start Speaking" id="ZUq-nh-yEC">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Stop Speaking" id="mJd-sK-eSh">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Format" id="PVj-Xb-vY4">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Format" id="rZL-gU-0t1">
+                                    <items>
+                                        <menuItem title="Font" id="iuG-V3-Gqa">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Font" systemMenu="font" id="xvg-rt-Xxd">
+                                                <items>
+                                                    <menuItem title="Show Fonts" keyEquivalent="t" id="dT1-dt-sBI"/>
+                                                    <menuItem title="Bold" tag="2" keyEquivalent="b" id="9pR-IJ-bra"/>
+                                                    <menuItem title="Italic" tag="1" keyEquivalent="i" id="Lx1-KK-OoK"/>
+                                                    <menuItem title="Underline" keyEquivalent="u" id="Cf1-BW-Gd9"/>
+                                                    <menuItem isSeparatorItem="YES" id="gwQ-IT-rXK"/>
+                                                    <menuItem title="Bigger" tag="3" keyEquivalent="+" id="xB7-Z6-jBd"/>
+                                                    <menuItem title="Smaller" tag="4" keyEquivalent="-" id="txu-E6-ByE"/>
+                                                    <menuItem isSeparatorItem="YES" id="cGX-J9-rgj"/>
+                                                    <menuItem title="Kern" id="TRx-so-apd">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                        <menu key="submenu" title="Kern" id="SAu-9f-QC3">
+                                                            <items>
+                                                                <menuItem title="Use Default" id="BfT-Nb-FgV">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Use None" id="JBV-8M-zmh">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Tighten" id="jga-q9-K0T">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Loosen" id="dzE-qE-nYd">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                            </items>
+                                                        </menu>
+                                                    </menuItem>
+                                                    <menuItem title="Ligatures" id="ONw-4t-Sog">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                        <menu key="submenu" title="Ligatures" id="nOq-Fa-k43">
+                                                            <items>
+                                                                <menuItem title="Use Default" id="7OU-lZ-0QG">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Use None" id="wVH-vi-BHy">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Use All" id="cdV-cB-0SG">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                            </items>
+                                                        </menu>
+                                                    </menuItem>
+                                                    <menuItem title="Baseline" id="QYb-DJ-9eT">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                        <menu key="submenu" title="Baseline" id="OAR-DB-qDm">
+                                                            <items>
+                                                                <menuItem title="Use Default" id="9ns-Xm-R1Q">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Superscript" id="KeS-6U-sFo">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Subscript" id="0gE-eH-mhV">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Raise" id="XR4-gv-4qG">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem title="Lower" id="hHu-sW-BlY">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                            </items>
+                                                        </menu>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="bca-F6-X6W"/>
+                                                    <menuItem title="Show Colors" keyEquivalent="C" id="uCY-VT-7R0"/>
+                                                    <menuItem isSeparatorItem="YES" id="5sE-cj-PUJ"/>
+                                                    <menuItem title="Copy Style" keyEquivalent="c" id="u4o-3F-v4w">
+                                                        <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Paste Style" keyEquivalent="v" id="wbp-rd-3wH">
+                                                        <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                        <menuItem title="Text" id="Tgd-fa-VKZ">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <menu key="submenu" title="Text" id="evs-R4-imj">
+                                                <items>
+                                                    <menuItem title="Align Left" keyEquivalent="{" id="cSa-zA-tGo"/>
+                                                    <menuItem title="Center" keyEquivalent="|" id="wFM-Ig-HWZ"/>
+                                                    <menuItem title="Justify" id="osu-3e-fuG">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Align Right" keyEquivalent="}" id="Nzt-ia-HVs"/>
+                                                    <menuItem isSeparatorItem="YES" id="crP-VR-3m4"/>
+                                                    <menuItem title="Writing Direction" id="h0D-gE-q80">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                        <menu key="submenu" title="Writing Direction" id="Nzd-tF-ALb">
+                                                            <items>
+                                                                <menuItem title="Paragraph" enabled="NO" id="G0R-yB-ANg">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="zJz-8p-1Y0">
+                                                                    <string key="title">	Default</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="sk7-dg-ev3">
+                                                                    <string key="title">	Left to Right</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="QGG-Vv-MlR">
+                                                                    <string key="title">	Right to Left</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem isSeparatorItem="YES" id="6oB-2h-NJj"/>
+                                                                <menuItem title="Selection" enabled="NO" id="dTC-4n-0Jb">
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="f2p-tE-Bg1">
+                                                                    <string key="title">	Default</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="k37-o0-5vV">
+                                                                    <string key="title">	Left to Right</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                                <menuItem id="ktb-2e-c5V">
+                                                                    <string key="title">	Right to Left</string>
+                                                                    <modifierMask key="keyEquivalentModifierMask"/>
+                                                                </menuItem>
+                                                            </items>
+                                                        </menu>
+                                                    </menuItem>
+                                                    <menuItem isSeparatorItem="YES" id="GYU-0u-wR6"/>
+                                                    <menuItem title="Show Ruler" id="1yC-dh-TCJ">
+                                                        <modifierMask key="keyEquivalentModifierMask"/>
+                                                    </menuItem>
+                                                    <menuItem title="Copy Ruler" keyEquivalent="c" id="nhn-zJ-gLK">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                    </menuItem>
+                                                    <menuItem title="Paste Ruler" keyEquivalent="v" id="lbg-80-ewC">
+                                                        <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                                    </menuItem>
+                                                </items>
+                                            </menu>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="View" id="0Rf-uU-L1E">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="View" id="2lb-Qp-s1Z">
+                                    <items>
+                                        <menuItem title="Show Toolbar" keyEquivalent="t" id="2GL-Pn-bOF">
+                                            <modifierMask key="keyEquivalentModifierMask" option="YES" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Customize Toolbar…" id="Gkg-2Y-Gfu">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="xs5-G4-mh0"/>
+                                        <menuItem title="Show Sidebar" keyEquivalent="s" id="n0E-2H-xkR">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                        </menuItem>
+                                        <menuItem title="Enter Full Screen" keyEquivalent="f" id="Mlp-aB-0H1">
+                                            <modifierMask key="keyEquivalentModifierMask" control="YES" command="YES"/>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Window" id="MPI-eK-4JS">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Window" systemMenu="window" id="9jj-CD-TGQ">
+                                    <items>
+                                        <menuItem title="Minimize" keyEquivalent="m" id="uyA-8m-jBZ"/>
+                                        <menuItem title="Zoom" id="xtT-gy-D5d">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="uQP-Sz-Ulj"/>
+                                        <menuItem title="Bring All to Front" id="ocW-6L-8aO">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Help" id="6Xk-gP-vqX">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Help" systemMenu="help" id="L5u-f3-NSr">
+                                    <items>
+                                        <menuItem title="ZuruPlayer Help" keyEquivalent="?" id="voa-Cn-bpW"/>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                    <connections>
+                        <outlet property="delegate" destination="hbC-8Q-FYV" id="f5r-u8-g9A"/>
+                    </connections>
+                </application>
+                <customObject id="K9R-2C-9GC" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+                <customObject id="hbC-8Q-FYV" customClass="AppDelegate" customModule="TinyPlayer" customModuleProvider="target"/>
+                <customObject id="8Tb-4t-Ztc" customClass="NSFontManager"/>
+            </objects>
+            <point key="canvasLocation" x="75" y="0.0"/>
+        </scene>
+        <!--Window Controller-->
+        <scene sceneID="Gro-4p-KP9">
+            <objects>
+                <windowController id="bmV-Tg-H2b" sceneMemberID="viewController">
+                    <window key="window" title="Window" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="x7X-6c-sjU">
+                        <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
+                        <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+                        <rect key="contentRect" x="196" y="239" width="480" height="270"/>
+                        <rect key="screenRect" x="0.0" y="0.0" width="1440" height="875"/>
+                        <view key="contentView" id="yoh-eu-It4">
+                            <rect key="frame" x="0.0" y="0.0" width="480" height="270"/>
+                            <autoresizingMask key="autoresizingMask"/>
+                        </view>
+                        <connections>
+                            <outlet property="delegate" destination="bmV-Tg-H2b" id="jZb-Ks-IKV"/>
+                        </connections>
+                    </window>
+                    <connections>
+                        <segue destination="oIL-zG-YV6" kind="relationship" relationship="window.shadowedContentViewController" id="Wzc-9c-hiX"/>
+                    </connections>
+                </windowController>
+                <customObject id="zWH-nQ-sAH" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="66" y="-245"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="2vf-iY-gON">
+            <objects>
+                <viewController id="oIL-zG-YV6" sceneMemberID="viewController">
+                    <view key="view" id="fGp-xZ-tdo">
+                        <rect key="frame" x="0.0" y="0.0" width="480" height="270"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </view>
+                </viewController>
+                <customObject id="5Di-jX-rPF" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="773" y="-276"/>
+        </scene>
+    </scenes>
+</document>

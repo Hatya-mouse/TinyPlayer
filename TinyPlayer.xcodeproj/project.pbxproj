@@ -7,19 +7,24 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		211F549727B649E80038A94C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 211F549627B649E80038A94C /* Main.storyboard */; };
 		21DE3BDA27B5272E00591BE2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DE3BD927B5272E00591BE2 /* AppDelegate.swift */; };
-		21DE3BDC27B5272E00591BE2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DE3BDB27B5272E00591BE2 /* ViewController.swift */; };
 		21DE3BDE27B5272F00591BE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 21DE3BDD27B5272F00591BE2 /* Assets.xcassets */; };
-		21DE3BE127B5272F00591BE2 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 21DE3BDF27B5272F00591BE2 /* Main.storyboard */; };
+		21DE3BEA27B5278100591BE2 /* VideoPlayerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DE3BE827B5278100591BE2 /* VideoPlayerController.swift */; };
+		21DE3BEB27B5278100591BE2 /* VideoPlayerController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 21DE3BE927B5278100591BE2 /* VideoPlayerController.xib */; };
+		21DE3BED27B52F4300591BE2 /* PopoverResize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DE3BEC27B52F4300591BE2 /* PopoverResize.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		211F549627B649E80038A94C /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
 		21DE3BD627B5272E00591BE2 /* TinyPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TinyPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		21DE3BD927B5272E00591BE2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		21DE3BDB27B5272E00591BE2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		21DE3BDD27B5272F00591BE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		21DE3BE027B5272F00591BE2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		21DE3BE227B5272F00591BE2 /* TinyPlayer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TinyPlayer.entitlements; sourceTree = "<group>"; };
+		21DE3BE827B5278100591BE2 /* VideoPlayerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerController.swift; sourceTree = "<group>"; };
+		21DE3BE927B5278100591BE2 /* VideoPlayerController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = VideoPlayerController.xib; sourceTree = "<group>"; };
+		21DE3BEC27B52F4300591BE2 /* PopoverResize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopoverResize.swift; sourceTree = "<group>"; };
+		21DE3BEE27B5354F00591BE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,10 +57,13 @@
 		21DE3BD827B5272E00591BE2 /* TinyPlayer */ = {
 			isa = PBXGroup;
 			children = (
+				21DE3BEE27B5354F00591BE2 /* Info.plist */,
 				21DE3BD927B5272E00591BE2 /* AppDelegate.swift */,
-				21DE3BDB27B5272E00591BE2 /* ViewController.swift */,
+				21DE3BEC27B52F4300591BE2 /* PopoverResize.swift */,
+				21DE3BE827B5278100591BE2 /* VideoPlayerController.swift */,
+				21DE3BE927B5278100591BE2 /* VideoPlayerController.xib */,
+				211F549627B649E80038A94C /* Main.storyboard */,
 				21DE3BDD27B5272F00591BE2 /* Assets.xcassets */,
-				21DE3BDF27B5272F00591BE2 /* Main.storyboard */,
 				21DE3BE227B5272F00591BE2 /* TinyPlayer.entitlements */,
 			);
 			path = TinyPlayer;
@@ -119,8 +127,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				211F549727B649E80038A94C /* Main.storyboard in Resources */,
+				21DE3BEB27B5278100591BE2 /* VideoPlayerController.xib in Resources */,
 				21DE3BDE27B5272F00591BE2 /* Assets.xcassets in Resources */,
-				21DE3BE127B5272F00591BE2 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,23 +140,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				21DE3BDC27B5272E00591BE2 /* ViewController.swift in Sources */,
+				21DE3BEA27B5278100591BE2 /* VideoPlayerController.swift in Sources */,
+				21DE3BED27B52F4300591BE2 /* PopoverResize.swift in Sources */,
 				21DE3BDA27B5272E00591BE2 /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXVariantGroup section */
-		21DE3BDF27B5272F00591BE2 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				21DE3BE027B5272F00591BE2 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		21DE3BE327B5272F00591BE2 /* Debug */ = {
@@ -277,8 +276,9 @@
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyPlayer/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSMainNibFile = VideoPlayerController;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -304,8 +304,9 @@
 				DEVELOPMENT_TEAM = FW8567YA4Q;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TinyPlayer/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSMainNibFile = VideoPlayerController;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
